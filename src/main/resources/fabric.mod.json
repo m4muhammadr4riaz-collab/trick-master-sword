@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "trickmaster",
+	"version": "${version}",
+	"name": "Trick Master Sword",
+	"description": "Adds the Trick Sword - a custom sword stronger than Netherite (12 attack damage). Made for the Trick Master Gaming channel.",
+	"authors": [
+		"Trick Master Gaming"
+	],
+	"contact": {
+		"homepage": "https://www.youtube.com/@TrickMasterGamingOfficial",
+		"sources": "https://www.youtube.com/@TrickMasterGamingOfficial"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/trickmaster/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.trickmaster.TrickMasterMod"
+		],
+		"client": [
+			"com.trickmaster.client.TrickMasterModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
